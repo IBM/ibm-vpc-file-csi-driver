@@ -1,4 +1,4 @@
-FROM golang:1.26.10
+FROM golang:1.26.12
 
 WORKDIR /go/src/github.com/IBM/ibm-vpc-file-csi-driver
 ADD . /go/src/github.com/IBM/ibm-vpc-file-csi-driver
